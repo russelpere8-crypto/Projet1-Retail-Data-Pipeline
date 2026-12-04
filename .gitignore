@@ -32,6 +32,3 @@ Thumbs.db
 .coverage
 htmlcov/
 .pytest_cache/
-
-# Power BI reports
-*.pbix

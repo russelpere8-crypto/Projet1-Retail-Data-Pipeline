@@ -28,3 +28,10 @@ logs/
 # Operating system
 .DS_Store
 Thumbs.db
+# Test and coverage artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Power BI reports
+*.pbix

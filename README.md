@@ -1,4 +1,4 @@
-# Projet 1 — Retail Data Pipeline & Business Intelligence
+# Retail Data Pipeline & Business Intelligence
 
 ## Présentation du projet
 
@@ -93,3 +93,15 @@ Ce projet permet de mettre en pratique :
 ## Conclusion
 
 Ce projet illustre la réalisation d'une chaîne complète de traitement et de valorisation des données, depuis les fichiers sources jusqu'à la restitution des indicateurs métier dans un tableau de bord interactif.
+
+###VUE-GLOBALE
+
+![Agent Superviseur](ANALYSE-image/vue%20globale.PNG)
+
+###ANALYSE-GEOGRAPHIQUE
+
+![Agent Superviseur](ANALYSE-image/analyse%20geographique.PNG)
+
+###ANALYSE-VENDEURS
+
+![Agent Superviseur](ANALYSE-image/analyse%20des%20vendeurs.PNG)

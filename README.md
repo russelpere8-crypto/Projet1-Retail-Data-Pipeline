@@ -94,14 +94,14 @@ Ce projet permet de mettre en pratique :
 
 Ce projet illustre la réalisation d'une chaîne complète de traitement et de valorisation des données, depuis les fichiers sources jusqu'à la restitution des indicateurs métier dans un tableau de bord interactif.
 
-###VUE-GLOBALE
+##VUE-GLOBALE
 
 ![vue globale](ANALYSE-image/vue%20globale.PNG)
 
-###ANALYSE-GEOGRAPHIQUE
+##ANALYSE-GEOGRAPHIQUE
 
-![analyse geographique](ANALYSE-image/analyse%20geographique.PNG)
+![analyse geographique](ANALYSE-image/analyse%20geograghique.PNG)
 
-###ANALYSE-VENDEURS
+##ANALYSE-VENDEURS
 
 ![analyse des vendeurs](ANALYSE-image/analyse%20des%20vendeurs.PNG)

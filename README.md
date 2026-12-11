@@ -96,12 +96,12 @@ Ce projet illustre la réalisation d'une chaîne complète de traitement et de v
 
 ###VUE-GLOBALE
 
-![Agent Superviseur](ANALYSE-image/vue%20globale.PNG)
+![vue globale](ANALYSE-image/vue%20globale.PNG)
 
 ###ANALYSE-GEOGRAPHIQUE
 
-![Agent Superviseur](ANALYSE-image/analyse%20geographique.PNG)
+![analyse geographique](ANALYSE-image/analyse%20geographique.PNG)
 
 ###ANALYSE-VENDEURS
 
-![Agent Superviseur](ANALYSE-image/analyse%20des%20vendeurs.PNG)
+![analyse des vendeurs](ANALYSE-image/analyse%20des%20vendeurs.PNG)
